@@ -9,5 +9,6 @@ jobs:
         with: {python-version: '3.12'}
       - name: Tests, demo, chart diff, example
         run: |
+          chmod +x bin/ara1012
           make check
 
